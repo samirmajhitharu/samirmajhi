@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Samir Majhi Tharu — Best Creative UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Samir Majhi Tharu, one of the best creative UI/UX designers from Itahari, Nepal." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa6b2; --accent:#6ee7b7; --glass: rgba(255,255,255,0.04);
+      --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    [data-theme="light"]{
+      --bg:#f6f8fb; --card:#ffffff; --muted:#556074; --accent:#0ea5a4; --glass: rgba(0,0,0,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:var(--font-sans);background:linear-gradient(180deg,var(--bg),#071022);color:var(--muted);-webkit-font-smoothing:antialiased}
+    .container{max-width:980px;margin:40px auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#3b82f6);display:flex;align-items:center;justify-content:center;color:#042029;font-weight:700;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    h1{margin:0;font-size:1.4rem;color:buttonface}
+    .tag{font-size:0.86rem;color:var(--muted)}
+    nav{display:flex;gap:12px}
+    a.btn{padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:600;background:var(--glass);color:var(--muted);border:1px solid rgba(255,255,255,0.03)}
+
+    main{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:26px}
+    .card{background:var(--card);border-radius:14px;padding:18px;color:var(--muted);box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .profile{display:flex;gap:14px;align-items:center}
+    .avatar{width:86px;height:86px;border-radius:14px;background:linear-gradient(180deg,#0ea5a4,#3b82f6);display:flex;align-items:center;justify-content:center;font-weight:800;color:#022; font-size:1.05rem}
+    .intro h2{margin:0 0 6px 0;color:buttonface}
+    .cta{margin-top:12px;display:flex;gap:10px}
+    .primary{background:linear-gradient(90deg,var(--accent),#60a5fa);color:#021121;border:none;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .secondary{background:transparent;border:1px solid rgba(255,255,255,0.05);padding:10px 14px;border-radius:10px;color:var(--muted)}
+
+    .section{margin-top:16px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{padding:6px 10px;border-radius:999px;background:var(--glass);font-weight:600}
+
+    .projects{display:grid;gap:12px}
+    .project{padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);}
+    .project h3{margin:0;color:buttonface}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:0.9rem}
+
+    @media (max-width:980px){
+      main{grid-template-columns:1fr;}
+      .container{margin:18px;padding:16px}
+    }
+
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);font-weight:700}
+
+    form{display:flex;flex-direction:column;gap:10px}
+    label{font-size:0.82rem;color:var(--muted)}
+    input,textarea{padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:buttonface;resize:vertical}
+    button[type="submit"]{padding:10px;border-radius:10px;border:none;background:linear-gradient(90deg,var(--accent),#60a5fa);font-weight:700}
+
+    .fade-up{opacity:0;transform:translateY(8px);animation:fadeUp 600ms forwards}
+    @keyframes fadeUp{to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div class="container" id="page">
+    <header class="fade-up">
+      <div class="brand">
+        <div class="logo">SM</div>
+        <div>
+          <h1>Samir Majhi Tharu</h1>
+          <div class="tag">Best Creative UI/UX Designer • Problem Solver</div>
+        </div>
+      </div>
+      <div>
+        <nav>
+          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#projects">Projects</a>
+          <a class="btn" href="#contact">Contact</a>
+          <button id="themeToggle" class="btn" aria-label="Toggle theme">Theme</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card fade-up" style="animation-delay:60ms">
+          <div class="profile">
+            <div class="avatar">SM</div>
+            <div class="intro">
+              <h2>Hello — I'm Samir</h2>
+              <p class="muted">A best creative UI/UX designer focused on crafting intuitive and visually appealing digital experiences. I enjoy turning ideas into elegant, user-centered designs.</p>
+              <div class="cta">
+                <a class="primary" href="#contact">Get in touch</a>
+                <a class="secondary" href="#projects">See projects</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3 style="color:buttonface">Skills</h3>
+            <div class="skills">
+              <span class="skill">UI/UX Design</span>
+              <span class="skill">Accessibility</span>
+              <span class="skill">Responsive Design</span>
+              <span class="skill">Git</span>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3 style="color:buttonface">About</h3>
+            <p class="muted">I like creating small, intentional interfaces and learning new tools. This one-file site is an example of keeping things simple while remaining functional and visually refined to show the best UI/UX experience.</p>
+          </div>
+
+          <div id="projects" class="section">
+            <h3 style="color:buttonface">Selected projects</h3>
+            <div class="projects">
+              <article class="project">
+                <h3>Personal Portfolio</h3>
+                <p class="muted">A lightweight, single-file portfolio — designed with the best UI/UX principles for speed and usability.</p>
+              </article>
+              <article class="project">
+                <h3>Mini UI Library</h3>
+                <p class="muted">Reusable components and a tiny stylesheet for consistent, clean UI elements that follow top UX standards.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="card fade-up" style="margin-top:14px;animation-delay:120ms">
+          <h3 style="color:buttonface">Notes</h3>
+          <p class="muted">Feel free to customize colors, fonts, and projects. For a simple deploy: rename this file to <code>index.html</code> and drop it on any static host (GitHub Pages, Netlify, Vercel, etc.).</p>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card fade-up" style="animation-delay:80ms">
+          <h3 style="color:buttonface">Contact</h3>
+          <form id="contactForm">
+            <label for="name">Name</label>
+            <input id="name" name="name" placeholder="Your name" required />
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Hi Samir — I'd like to..." required></textarea>
+            <button type="submit">Send message</button>
+            <div id="formStatus" class="muted" style="font-size:0.9rem;margin-top:8px"></div>
+          </form>
+        </div>
+
+        <div class="card fade-up" style="margin-top:12px;animation-delay:100ms">
+          <h3 style="color:buttonface">Quick info</h3>
+          <p class="muted"><span class="pill">Location</span> Itahari, Nepal</p>
+          <p class="muted"><span class="pill">Email</span> samirmajhitharu19@gmail.com</p>
+          <p class="muted"><span class="pill">Availability</span> Open to collaboration</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="muted">Created by Samir Majhi Tharu — Best UI/UX Designer</div>
+    </footer>
+  </div>
+
+  <script>
+    const root = document.documentElement;
+    const stored = localStorage.getItem('theme');
+    if(stored){ document.documentElement.setAttribute('data-theme', stored); }
+    const btn = document.getElementById('themeToggle');
+    btn.addEventListener('click', ()=>{
+      const current = document.documentElement.getAttribute('data-theme');
+      const next = current === 'light' ? '' : 'light';
+      if(next) document.documentElement.setAttribute('data-theme', next); else document.documentElement.removeAttribute('data-theme');
+      localStorage.setItem('theme', next);
+    });
+
+    const form = document.getElementById('contactForm');
+    const status = document.getElementById('formStatus');
+    form.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+      if(!name||!email||!message){ status.textContent = 'Please fill out all fields.'; return; }
+      status.textContent = 'Preparing message...';
+      const subject = encodeURIComponent('Contact from portfolio — ' + name);
+      const body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
+      const mailto = `mailto:samirmajhitharu19@gmail.com?subject=${subject}&body=${body}`;
+      window.open(mailto, '_blank');
+      status.textContent = 'Opened your email client. If that did not work, copy your message and send it to samirmajhitharu19@gmail.com';
+    });
+
+    document.addEventListener('DOMContentLoaded', ()=>{
+      document.querySelectorAll('.fade-up').forEach((el,i)=>{ el.style.animationDelay = (i*60)+'ms'; });
+    });
+  </script>
+</body>
+</html>
